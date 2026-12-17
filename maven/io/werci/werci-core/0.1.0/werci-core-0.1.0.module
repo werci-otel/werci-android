@@ -1,0 +1,120 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.werci",
+    "module": "werci-core",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "werci-core-0.1.0.aar",
+          "url": "werci-core-0.1.0.aar",
+          "size": 700825,
+          "sha512": "08fe82fdafff3ef552584970b9d871ab5f07522e48e9ec490987fb2ef4235efbdbd6eb7d7b934e4d7d92c4b52f74ab5b5efdad78177be7a888efd285f2dad2d8",
+          "sha256": "ba8c76ead842c9ca2e96f71d9a51bf0852647e76802b3f668d1ed5af882e65ec",
+          "sha1": "834a4439f1a7b8b9e9eba4b8c1c4efd801a0e644",
+          "md5": "bf369c17eb405be5e26ab320d64e0258"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.opentelemetry",
+          "module": "opentelemetry-bom",
+          "version": {
+            "requires": "1.68.0"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "io.opentelemetry",
+          "module": "opentelemetry-sdk"
+        },
+        {
+          "group": "io.opentelemetry",
+          "module": "opentelemetry-exporter-otlp",
+          "excludes": [
+            {
+              "group": "io.opentelemetry",
+              "module": "opentelemetry-exporter-sender-okhttp"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "werci-core-0.1.0.aar",
+          "url": "werci-core-0.1.0.aar",
+          "size": 700825,
+          "sha512": "08fe82fdafff3ef552584970b9d871ab5f07522e48e9ec490987fb2ef4235efbdbd6eb7d7b934e4d7d92c4b52f74ab5b5efdad78177be7a888efd285f2dad2d8",
+          "sha256": "ba8c76ead842c9ca2e96f71d9a51bf0852647e76802b3f668d1ed5af882e65ec",
+          "sha1": "834a4439f1a7b8b9e9eba4b8c1c4efd801a0e644",
+          "md5": "bf369c17eb405be5e26ab320d64e0258"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "werci-core-0.1.0-sources.jar",
+          "url": "werci-core-0.1.0-sources.jar",
+          "size": 271442,
+          "sha512": "2c5161b49bc0987757a324bee5c235d1c97ddcf2a8a57f75d693bd610ac184c0866cffdc49bb39a8d9bacfc930fb35771f52b7d96a827fcff22be3b233d5dc10",
+          "sha256": "717e50ddd27f88e4f4d3bfb576f3580bf21727886a0bcc418b159e40dd85f12e",
+          "sha1": "fa01222fafe5808936aa90a68213ed501dc7e4f9",
+          "md5": "654b74e4a6b88ef1ee34cd3723991ba1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.werci",
+    "module": "werci-okhttp",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "werci-okhttp-0.1.0.aar",
+          "url": "werci-okhttp-0.1.0.aar",
+          "size": 12551,
+          "sha512": "dad579e35dde5cbf63593172b1acf5faf404779850031367651d419ae06b3700d5e5a326276995e4be6e7d67c167a13085e7f8f900b8240e71d59da8e4304173",
+          "sha256": "b4fd0c091f2063957ea4050066f646b5d510adbca68531e65802a7222b288e9c",
+          "sha1": "afac95ad088a927c3855df6b8be199f38d9156b1",
+          "md5": "2306717fc60dbcdb86d8e483eb0548e9"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.werci",
+          "module": "werci-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "werci-okhttp-0.1.0.aar",
+          "url": "werci-okhttp-0.1.0.aar",
+          "size": 12551,
+          "sha512": "dad579e35dde5cbf63593172b1acf5faf404779850031367651d419ae06b3700d5e5a326276995e4be6e7d67c167a13085e7f8f900b8240e71d59da8e4304173",
+          "sha256": "b4fd0c091f2063957ea4050066f646b5d510adbca68531e65802a7222b288e9c",
+          "sha1": "afac95ad088a927c3855df6b8be199f38d9156b1",
+          "md5": "2306717fc60dbcdb86d8e483eb0548e9"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "werci-okhttp-0.1.0-sources.jar",
+          "url": "werci-okhttp-0.1.0-sources.jar",
+          "size": 5449,
+          "sha512": "e56e98492a245de1ee96d21730499e8330d69f34a51420c49fb1ac82ca1e57a8d9401faef565327ba62784cd5c3a48f9209b81d99650194a64ff02e40783ba6f",
+          "sha256": "1828b4934163a9e3b17fe9d7bf47762322e0d513b651b4e652b5166c3e144468",
+          "sha1": "bfc5b3474d1eba839473405df21c69201e1cf199",
+          "md5": "9047beaa192e612000aab83003db1813"
+        }
+      ]
+    }
+  ]
+}

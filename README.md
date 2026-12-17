@@ -3,7 +3,7 @@
 The Werci Android SDK sends your app's crashes, ANRs, hangs, errors, logs, screens, taps, HTTP requests, metrics and session replays to the Werci dashboard, built on OpenTelemetry. This repo distributes it as binary AARs in a Maven repository, with the Werci Gradle plugin.
 
 - Android 7.0 (API 24) or later, Kotlin or Java
-- Each version is a tag of this repo
+- Latest version: 0.1.0 (each version is a tag of this repo)
 
 | Module | Add it | What it captures |
 | --- | --- | --- |
@@ -55,15 +55,15 @@ In the app module's `build.gradle.kts`, with the same version on every line:
 ```kotlin
 plugins {
     id("com.android.application")
-    id("io.werci.gradle") version "<version>"
+    id("io.werci.gradle") version "0.1.0"
 }
 
 dependencies {
-    implementation("io.werci:werci-core:<version>")
-    implementation("io.werci:werci-okhttp:<version>")   // if the app uses OkHttp
-    implementation("io.werci:werci-fragment:<version>") // if the app uses AndroidX fragments
-    implementation("io.werci:werci-compose:<version>")  // if the app uses Jetpack Compose
-    implementation("io.werci:werci-replay:<version>")   // for session replay
+    implementation("io.werci:werci-core:0.1.0")
+    implementation("io.werci:werci-okhttp:0.1.0")   // if the app uses OkHttp
+    implementation("io.werci:werci-fragment:0.1.0") // if the app uses AndroidX fragments
+    implementation("io.werci:werci-compose:0.1.0")  // if the app uses Jetpack Compose
+    implementation("io.werci:werci-replay:0.1.0")   // for session replay
 }
 ```
 
