@@ -1,0 +1,103 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.werci",
+    "module": "werci-compose",
+    "version": "0.2.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "werci-compose-0.2.0-SNAPSHOT.aar",
+          "url": "werci-compose-0.2.0-SNAPSHOT.aar",
+          "size": 8654,
+          "sha512": "e2015be09b70ce3227218e9ef1c825fe4d09863d09cdc2ae9d5a71039dcf271b524a403411920bd1faae98f9ffe8682e1ff3a574d11771b8ce97007b33a71031",
+          "sha256": "27cac34f67fd4a1b075bb66f390618a2ab866f355518120b9ef21c5afba60389",
+          "sha1": "329d5af56473da1113c280ac793b9dcd6e9e8100",
+          "md5": "505e49a930a4a27d8698fc4c4bfb5657"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.werci",
+          "module": "werci-core",
+          "version": {
+            "requires": "0.2.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "werci-compose-0.2.0-SNAPSHOT.aar",
+          "url": "werci-compose-0.2.0-SNAPSHOT.aar",
+          "size": 8654,
+          "sha512": "e2015be09b70ce3227218e9ef1c825fe4d09863d09cdc2ae9d5a71039dcf271b524a403411920bd1faae98f9ffe8682e1ff3a574d11771b8ce97007b33a71031",
+          "sha256": "27cac34f67fd4a1b075bb66f390618a2ab866f355518120b9ef21c5afba60389",
+          "sha1": "329d5af56473da1113c280ac793b9dcd6e9e8100",
+          "md5": "505e49a930a4a27d8698fc4c4bfb5657"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "werci-compose-0.2.0-SNAPSHOT-sources.jar",
+          "url": "werci-compose-0.2.0-SNAPSHOT-sources.jar",
+          "size": 3581,
+          "sha512": "52983f358ecf745cc28708f330bea6948163d85c90ba78ce3cc14f2480939cf728d9852b59abc46332b9ff51488f81b149fab7ce7c38d8774ed682a2091f59be",
+          "sha256": "87b3c25b2c1be7639c9938df6135fdaaf19dcda32cb067311d65c7f484b22497",
+          "sha1": "81285d71519a12122c61c3495b24f86da50badaa",
+          "md5": "d2033327a37fcdf045205b8e2d9cd228"
+        }
+      ]
+    }
+  ]
+}

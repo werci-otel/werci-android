@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.werci",
+    "module": "werci-replay",
+    "version": "0.2.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.werci",
+          "module": "werci-core",
+          "version": {
+            "requires": "0.2.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "werci-replay-0.2.0-SNAPSHOT.aar",
+          "url": "werci-replay-0.2.0-SNAPSHOT.aar",
+          "size": 121878,
+          "sha512": "2f3cf5c76fe23b0848d4fb7462f465bae1a7f4a8331f2c92a9acf02ce038e60aa3b7575d0e05a8e0c14c61f2afef42876813edfa9418ec5fbd529233c2f8c3e7",
+          "sha256": "caeef8d760a8f71e961fc272f32a85e96200885998f3d79447f9df7301a848c9",
+          "sha1": "4cb2acf576db6c1d0c0b4c2620998bd5659adf9b",
+          "md5": "c42c52464c27a81d0a46e8dbfb9db1fe"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.werci",
+          "module": "werci-core",
+          "version": {
+            "requires": "0.2.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "werci-replay-0.2.0-SNAPSHOT.aar",
+          "url": "werci-replay-0.2.0-SNAPSHOT.aar",
+          "size": 121878,
+          "sha512": "2f3cf5c76fe23b0848d4fb7462f465bae1a7f4a8331f2c92a9acf02ce038e60aa3b7575d0e05a8e0c14c61f2afef42876813edfa9418ec5fbd529233c2f8c3e7",
+          "sha256": "caeef8d760a8f71e961fc272f32a85e96200885998f3d79447f9df7301a848c9",
+          "sha1": "4cb2acf576db6c1d0c0b4c2620998bd5659adf9b",
+          "md5": "c42c52464c27a81d0a46e8dbfb9db1fe"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "werci-replay-0.2.0-SNAPSHOT-sources.jar",
+          "url": "werci-replay-0.2.0-SNAPSHOT-sources.jar",
+          "size": 43653,
+          "sha512": "cc4e302e544e21fde7267087ff0ea3f64132bca3e63e158b152635062f5d1bd4a495d585d0827bbcc2194c8ca20c4fcbd845719f4c1ba7c9e89b74429875ee1b",
+          "sha256": "284ae7e7a9d6c5f7cd04ba597988032ad9a530464d72c06865d1c468cc4f3029",
+          "sha1": "e11798d30a59d42fd66cc7a65bee23cc86c441c8",
+          "md5": "94894296694240333a07c0da8519c655"
+        }
+      ]
+    }
+  ]
+}

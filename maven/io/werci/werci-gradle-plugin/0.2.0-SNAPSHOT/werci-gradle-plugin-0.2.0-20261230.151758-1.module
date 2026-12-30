@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.werci",
+    "module": "werci-gradle-plugin",
+    "version": "0.2.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "werci-gradle-plugin-0.2.0-SNAPSHOT.jar",
+          "url": "werci-gradle-plugin-0.2.0-SNAPSHOT.jar",
+          "size": 84273,
+          "sha512": "962b92b972214b0e0e5554f176921ecb5bb9af25e8f8ea5a061d06a0680766a417d52b382049a80ef1ea643858a5419a9835166de2d944b376c7d015ae104044",
+          "sha256": "7240c27e82234aacefce0208d7afd2b5e8ff1ed41e43a06237f6521a22bac2b8",
+          "sha1": "316faddb6e2dc3425814c4964df2015222bf6081",
+          "md5": "cf82bb937fcdaab5709fbbb76972b447"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "werci-gradle-plugin-0.2.0-SNAPSHOT.jar",
+          "url": "werci-gradle-plugin-0.2.0-SNAPSHOT.jar",
+          "size": 84273,
+          "sha512": "962b92b972214b0e0e5554f176921ecb5bb9af25e8f8ea5a061d06a0680766a417d52b382049a80ef1ea643858a5419a9835166de2d944b376c7d015ae104044",
+          "sha256": "7240c27e82234aacefce0208d7afd2b5e8ff1ed41e43a06237f6521a22bac2b8",
+          "sha1": "316faddb6e2dc3425814c4964df2015222bf6081",
+          "md5": "cf82bb937fcdaab5709fbbb76972b447"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "werci-gradle-plugin-0.2.0-SNAPSHOT-sources.jar",
+          "url": "werci-gradle-plugin-0.2.0-SNAPSHOT-sources.jar",
+          "size": 23934,
+          "sha512": "da3d6e3bd2e9967caee5e470b7a738eae66d71dcfc35741f13af3c7ee5836e261357660795e0c22d2c5d7713bb0b1af11f593928232b9bc95cc79d4702fee51c",
+          "sha256": "15e578327012b794ab50c4ea0a13dd8a7cb5cb563bf6cff293cc6d7b4cabc4ff",
+          "sha1": "266c8da49e109caf05c24a85a59afa7293045694",
+          "md5": "a6fc43f883d53da69790d820fc469330"
+        }
+      ]
+    }
+  ]
+}
